@@ -43,7 +43,7 @@ dependencies {
     modRuntimeOnly("dev.engine-room.flywheel:flywheel-neoforge-${minecraft_version}:${flywheel_version}")
     modImplementation("com.tterrag.registrate:Registrate:${registrate_version}")
     modImplementation("maven.modrinth:vercte-satchels:${project.satchels_version}")
-    modImplementation "dev.simulated_team.simulated:simulated-neoforge-${project.minecraft_version}:${project.simulated_version}"
+    modImplementation("dev.simulated_team.simulated:simulated-neoforge-${project.minecraft_version}:${project.simulated_version}") { transitive = false}
     modImplementation "maven.modrinth:create-aeronautics:${project.simulated_version}+mc${project.minecraft_version}"
     compileOnly("dev.engine-room.flywheel:flywheel-neoforge-api-${minecraft_version}:${flywheel_version}")
     runtimeOnly("dev.engine-room.flywheel:flywheel-neoforge-${minecraft_version}:${flywheel_version}")
@@ -52,7 +52,7 @@ dependencies {
     modImplementation "curse.maven:cosmetic-armor-reworked-237307:${project.cosmetic_armor_version}"
     modCompileOnly "top.theillusivec4.curios:curios-neoforge:${curios_version}:api"
     modRuntimeOnly "top.theillusivec4.curios:curios-neoforge:${curios_version}"
-    modApi("dev.ryanhcode.sable:sable-common-${project.minecraft_version}:${project.sable_version}")
+    api("dev.ryanhcode.sable:sable-common-${project.minecraft_version}:${project.sable_version}")
 }
 
 var generateModMetadata = tasks.register("generateModMetadata", ProcessResources) {
